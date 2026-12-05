@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.zeyu.rayneo.amapbridge"
+    android:versionCode="60"
+    android:versionName="0.2.56">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+    <application
+        android:allowBackup="false"
+        android:label="RayNeo AMap Bridge"
+        android:supportsRtl="true">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="Independent AMap navigation to Turbo IO TNV1, phone-local IPC" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+    </application>
+</manifest>
